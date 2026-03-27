@@ -1,0 +1,8 @@
+CREATE TABLE tickets (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    vehicle_number VARCHAR(20),
+    entry_time DATETIME,
+    exit_time DATETIME,
+    fine DECIMAL(10,2),
+    status VARCHAR(20)
+);

@@ -1,0 +1,31 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* HERO SECTION */
+.hero {
+    background: url('images/bg.jpg') no-repeat center center/cover;
+    height: 90vh;
+    position: relative;
+}
+
+.overlay {
+    background: rgba(0,0,0,0.6);
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+/* CARD EFFECT */
+.card {
+    border-radius: 15px;
+    transition: 0.3s;
+}
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* BUTTON */
+.btn {
+    border-radius: 25px;
+}
